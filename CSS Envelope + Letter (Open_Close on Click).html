@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)https://pkmoneyone.vercel.app/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Envelope + Letter (Open/Close on Click)</title>
+    <link rel="stylesheet" href="./CSS Envelope + Letter (Open_Close on Click)_files/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="envelope-wrapper flap">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>မောင့်ကို💗💗</strong>
+                        <p>အရမ်းချစ်တယ်နော်</p>
+                        <p>အာဘွား အာဘွား😘😘😘</p>
+                        <p>I love you😘</p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper')
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap')
+        })
+    </script>
+
+
+</body></html>
